@@ -101,7 +101,3 @@ cargo doc --no-deps --open --offline
 # Build the 32-bit open.mp component DLL
 cargo build -p basic-gamemode --target i686-pc-windows-msvc
 ```
-
-### Upstream `omp-gdk` Notes
-- `streamer-rs` keys `PlayerObject`s by raw pointer handle (`get_handle() as usize`), avoiding `omp-gdk 2.2.0`'s unloaded `PlayerObject_GetID`.
-- In `omp-gdk 2.2.0`, `Player::disable_player_race_checkpoint` calls `Checkpoint_Disable` instead of `RaceCheckpoint_Disable` upstream.

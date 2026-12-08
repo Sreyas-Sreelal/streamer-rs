@@ -49,7 +49,6 @@ impl StreamBackend for OmpBackend {
     ) -> Option<(Self::ObjectHandle, usize)> {
         let obj =
             player.create_player_object(spec.model_id, spec.pos, spec.rot, spec.draw_distance)?;
-        // Key by the underlying IPlayerObject* pointer to avoid omp-gdk's unloaded PlayerObject_GetID.
         let engine_key = obj.get_handle() as usize;
         Some((obj, engine_key))
     }
