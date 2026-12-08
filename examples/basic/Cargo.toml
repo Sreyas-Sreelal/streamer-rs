@@ -8,4 +8,4 @@ crate-type = ["cdylib"]
 
 [dependencies]
 omp = "2.1.0"
-streamer = { path = "../.." }
+omp-streamer = { path = "../.." }

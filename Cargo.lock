@@ -7,7 +7,7 @@ name = "basic-gamemode"
 version = "0.1.0"
 dependencies = [
  "omp",
- "streamer",
+ "omp-streamer",
 ]
 
 [[package]]
@@ -140,6 +140,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "omp-streamer"
+version = "0.1.0"
+dependencies = [
+ "omp",
+]
+
+[[package]]
 name = "paste"
 version = "1.0.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -198,13 +205,6 @@ name = "slab"
 version = "0.4.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
-
-[[package]]
-name = "streamer"
-version = "0.1.0"
-dependencies = [
- "omp",
-]
 
 [[package]]
 name = "syn"

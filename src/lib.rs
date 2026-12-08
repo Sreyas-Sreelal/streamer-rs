@@ -7,7 +7,7 @@
 //! # Quick Start
 //! ```no_run
 //! use omp::{events::Events, main, register, types::vector::Vector3};
-//! use streamer::{DynamicObjectId, DynamicObjectSpec, Streamer, StreamerEvents};
+//! use omp_streamer::{DynamicObjectId, DynamicObjectSpec, Streamer, StreamerEvents};
 //!
 //! struct GameMode {
 //!     streamer: Option<Streamer>,

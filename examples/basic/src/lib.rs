@@ -13,7 +13,7 @@ use omp::{
         vector::{Vector2, Vector3},
     },
 };
-use streamer::{
+use omp_streamer::{
     AreaShape, DynamicActorId, DynamicActorSpec, DynamicAreaId, DynamicAreaSpec,
     DynamicCheckpointId, DynamicCheckpointSpec, DynamicMapIconSpec, DynamicObjectId,
     DynamicObjectSpec, DynamicPickupId, DynamicPickupSpec, DynamicTextLabelSpec, ItemType,

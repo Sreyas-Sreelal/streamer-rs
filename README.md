@@ -20,7 +20,7 @@ A native Rust streamer crate for `open.mp` (`omprs`) gamemodes, built directly o
 
 ## Installation
 
-Add `omp` and `streamer` to your gamemode `Cargo.toml`:
+Add `omp` and `omp-streamer` to your gamemode `Cargo.toml`:
 
 ```toml
 [lib]
@@ -28,14 +28,14 @@ crate-type = ["cdylib"]
 
 [dependencies]
 omp = "2.2"
-streamer = { git = "https://github.com/Sreyas-Sreelal/streamer-rs" } # or "0.1" once published
+omp-streamer = "0.1" # or { git = "https://github.com/Sreyas-Sreelal/streamer-rs" }
 ```
 
 ## Quick Start
 
 ```rust
 use omp::{events::Events, main, register, types::vector::Vector3};
-use streamer::{DynamicObjectId, DynamicObjectSpec, Streamer, StreamerEvents};
+use omp_streamer::{DynamicObjectId, DynamicObjectSpec, Streamer, StreamerEvents};
 
 struct MyGameMode {
     streamer: Option<Streamer>,
