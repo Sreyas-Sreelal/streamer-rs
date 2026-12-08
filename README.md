@@ -1,5 +1,11 @@
 # streamer-rs
 
+[![CI](https://github.com/Sreyas-Sreelal/streamer-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/Sreyas-Sreelal/streamer-rs/actions/workflows/ci.yml)
+[![Crates.io](https://img.shields.io/crates/v/omp-streamer.svg)](https://crates.io/crates/omp-streamer)
+[![docs.rs](https://docs.rs/omp-streamer/badge.svg)](https://docs.rs/omp-streamer)
+[![GitHub Release](https://img.shields.io/github/v/release/Sreyas-Sreelal/streamer-rs)](https://github.com/Sreyas-Sreelal/streamer-rs/releases)
+[![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
+
 A native Rust streamer crate for `open.mp` (`omprs`) gamemodes, built directly on top of [`omp`](https://crates.io/crates/omp) with zero extra runtime dependencies.
 
 ## Features
